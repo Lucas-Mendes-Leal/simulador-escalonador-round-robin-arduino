@@ -1,0 +1,19 @@
+# Builds e binarios Arduino / PlatformIO
+build/
+*.hex
+*.elf
+*.bin
+.pio/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-*
+
+# Sistema operacional e temporarios
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
